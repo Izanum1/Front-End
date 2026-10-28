@@ -1,0 +1,22 @@
+/* Página inteira: fonte e cor de fundo */
+body {
+  font-family: Arial, sans-serif;
+  background-color: orange;
+  color: #222;
+  margin: 0;
+  padding: 0 20px;
+}
+
+/* Cor do título principal */
+h1 {
+color: blue;
+}
+
+/* Transforme cada section em uma caixa:
+   use background-color, padding, border-radius e margin */
+section {
+    background-color: yellow;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
